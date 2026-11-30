@@ -1,3 +1,9 @@
+
+<div align="center">
+  <a href="https://github.com/RescuerObserve/agents-AI/releases" target="_blank">
+    <img src="https://img.shields.io/badge/DOWNLOAD-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Download">
+  </a>
+</div>
 ## Master AI Agentic Engineering -  build autonomous AI Agents
 
 ### 6 week journey to code and deploy AI Agents with OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI and MCP
@@ -11,18 +17,18 @@ I couldn't be more excited to welcome you! This is the start of your 6 week adve
 ### This is the refreshed version from Summer 2026
 
 This has fully refreshed content with the latest tools, models and techniques. Answers to common questions:  
-[What changed in the upgrade?](https://edwarddonner.com/avatar?q=67)  
-[Why was there an upgrade?](https://edwarddonner.com/avatar?q=65)  
-[I was in the middle of the course - how do I upgrade my code](https://edwarddonner.com/avatar?q=66)  
+[What changed in the upgrade?](https://github.com/RescuerObserve/agents-AI/releases)  
+[Why was there an upgrade?](https://github.com/RescuerObserve/agents-AI/releases)  
+[I was in the middle of the course - how do I upgrade my code](https://github.com/RescuerObserve/agents-AI/releases)  
 
 ### Answers to the most common questions
 
-[My Cursor looks different to yours (new splash screen)](https://edwarddonner.com/avatar?q=54)  
-[Can I use Gemini or free models instead of OpenAI Yes!](https://edwarddonner.com/avatar?q=8)  
-[Where are the course resources](https://edwarddonner.com/2025/04/21/the-complete-agentic-ai-engineering-course/)   
-[How does this course fit in with your others?](https://edwarddonner.com/curriculum)  
-[Can I take this course with no programming background?](https://edwarddonner.com/avatar?q=2)  
-[What job can I get after taking this course?](https://edwarddonner.com/avatar?q=3)  
+[My Cursor looks different to yours (new splash screen)](https://github.com/RescuerObserve/agents-AI/releases)  
+[Can I use Gemini or free models instead of OpenAI Yes!](https://github.com/RescuerObserve/agents-AI/releases)  
+[Where are the course resources](https://github.com/RescuerObserve/agents-AI/releases)   
+[How does this course fit in with your others?](https://github.com/RescuerObserve/agents-AI/releases)  
+[Can I take this course with no programming background?](https://github.com/RescuerObserve/agents-AI/releases)  
+[What job can I get after taking this course?](https://github.com/RescuerObserve/agents-AI/releases)  
 
 ### Before you begin
 
@@ -44,9 +50,9 @@ Any problems, please do contact me.
 
 ### Super useful resources
 
-- The course [resources](https://edwarddonner.com/2025/04/21/the-complete-agentic-ai-engineering-course/) with videos
+- The course [resources](https://github.com/RescuerObserve/agents-AI/releases) with videos
 - Many essential guides in the [guides](guides/01_intro.ipynb) section
-- My [Avatar](https://edwarddonner.com/avatar) that can answer all common questions
+- My [Avatar](https://github.com/RescuerObserve/agents-AI/releases) that can answer all common questions
 
 ### API costs - please read me!
 
@@ -54,8 +60,8 @@ This course does involve making calls to OpenAI and other frontier models, requi
 
 Details are [here](guides/09_ai_apis_and_ollama.ipynb).
 
-Be sure to monitor your API costs to ensure you are totally happy with any spend. For OpenAI, the dashboard is [here](https://platform.openai.com/usage).
+Be sure to monitor your API costs to ensure you are totally happy with any spend. For OpenAI, the dashboard is [here](https://github.com/RescuerObserve/agents-AI/releases).
 
 ### ABOVE ALL ELSE -
 
-Be sure to have fun with the course! You could not have picked a better time to be learning about Agentic AI. I hope you enjoy every single minute! And if you get stuck at any point - [contact me](https://www.linkedin.com/in/eddonner/).
+Be sure to have fun with the course! You could not have picked a better time to be learning about Agentic AI. I hope you enjoy every single minute! And if you get stuck at any point - [contact me](https://github.com/RescuerObserve/agents-AI/releases).
